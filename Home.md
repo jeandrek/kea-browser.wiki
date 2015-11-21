@@ -1,2 +1,4 @@
 ![](https://github.com/Jonathan50/kea-browser/raw/master/src/html/kea.png)  
-Kea is a lightweight WebKit-based browser.
+Welcome to the Kea wiki!
+## What is Kea?
+Kea is a lightweight web browser based on the open-source [WebKit rendering engine](http://www.webkit.org/).

@@ -15,12 +15,14 @@ Once you have these, then to build and install, run:
 ./configure
 make && sudo make install
 ```
+### OS X
+Run the automated shell script with this command
+```sh
+curl https://raw.githubusercontent.com/Jonathan50/kea-browser/master/macosxinstaller.sh | sh
+```
 ### Windows
 TBA  
 Windows currently not supported. Use GTK+ in the mean time.
-### OS X
-TBA  
-OS X currently not supported. Use GTK+ in the mean time.
 
 ## Binaries
 If binaries are provided for your platform you may prefer to download these.  

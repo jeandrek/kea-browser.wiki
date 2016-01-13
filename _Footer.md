@@ -1,2 +1,2 @@
-Kea is a lightweight browser written in C with GTK3 and Webkit for educational purposes.
-For more info visit [The Kea website](http://jonathan50.github.io/kea-browser/) and [wiki](https://github.com/Jonathan50/kea-browser/wiki).
+Kea is a lightweight browser written in C with GTK+ and Webkit for educational purposes.
+For more info visit [the Kea website](http://jonathan50.github.io/kea-browser/) and [wiki](https://github.com/Jonathan50/kea-browser/wiki).
